@@ -59,6 +59,18 @@
 
    Finally, click *Save Changes*. If you wish, you can come back to this screen later and add or change the events the app handles.
 
+1. **Init the dB model in Heroku**. Go to the `plusplus` directory in Heroku instance:
+
+```$ FLASK_APP=app.py flask shell
+Python 3.9.0 (default, Oct  6 2020, 15:19:54)
+[GCC 9.3.0] on linux
+App: plusplus.app [production]
+Instance: /app/instance
+>>> from plusplus.models import db
+>>> db.create_all()```
+
+See [here](https://github.com/plusplusslack/pluspl.us/issues/198#issuecomment-903633350).
+
 1. **Invite your new bot to any channel in your Slack team and use it.**
 
     */invite @yourplusplus2bot*
