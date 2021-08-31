@@ -41,7 +41,7 @@
 
 1. **Deploy the app to Heroku.**
 
-   [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/subpar/pluspl.us/)
+   [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/SubparLabs/pluspl.us/)
 
    This app was designed for Heroku, and shouldn't cost much to operate there.
    You may have to put in a credit card to increase the number of free hours alloted per month, though.
